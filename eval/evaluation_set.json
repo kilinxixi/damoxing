@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "description": "本地劳动法规条款检索评测集；标注目标条款，不调用在线模型。",
+  "cases": [
+    {
+      "id": "AL-01",
+      "category": "annual_leave",
+      "query": "连续工作多久可以享受带薪年休假？",
+      "expected": [
+        {
+          "source_id": "enterprise_annual_leave_measures",
+          "article": "第三条"
+        }
+      ]
+    },
+    {
+      "id": "AL-02",
+      "category": "annual_leave",
+      "query": "累计工作满十年，年休假有几天？",
+      "expected": [
+        {
+          "source_id": "annual_leave_regulation",
+          "article": "第三条"
+        }
+      ]
+    },
+    {
+      "id": "AL-03",
+      "category": "annual_leave",
+      "query": "新员工入职当年年休假天数怎么折算？",
+      "expected": [
+        {
+          "source_id": "enterprise_annual_leave_measures",
+          "article": "第五条"
+        }
+      ]
+    },
+    {
+      "id": "AL-04",
+      "category": "annual_leave",
+      "query": "单位不安排年休假的话，应该怎么处理？",
+      "expected": [
+        {
+          "source_id": "annual_leave_regulation",
+          "article": "第五条"
+        },
+        {
+          "source_id": "annual_leave_regulation",
+          "article": "第七条"
+        }
+      ]
+    },
+    {
+      "id": "AL-05",
+      "category": "annual_leave",
+      "query": "未休年休假工资如何计算？",
+      "expected": [
+        {
+          "source_id": "enterprise_annual_leave_measures",
+          "article": "第十一条"
+        },
+        {
+          "source_id": "enterprise_annual_leave_measures",
+          "article": "第十条"
+        }
+      ]
+    },
+    {
+      "id": "AL-06",
+      "category": "annual_leave",
+      "query": "计算年休假工资时，日工资基数怎么确定？",
+      "expected": [
+        {
+          "source_id": "enterprise_annual_leave_measures",
+          "article": "第十一条"
+        },
+        {
+          "source_id": "enterprise_annual_leave_measures",
+          "article": "第十条"
+        }
+      ]
+    },
+    {
+      "id": "LC-01",
+      "category": "labor_contract",
+      "query": "建立劳动关系多久内必须签书面合同？",
+      "expected": [
+        {
+          "source_id": "labor_contract_law",
+          "article": "第十条"
+        }
+      ]
+    },
+    {
+      "id": "LC-02",
+      "category": "labor_contract",
+      "query": "试用期最长可以约定几个月？",
+      "expected": [
+        {
+          "source_id": "labor_contract_law",
+          "article": "第十九条"
+        }
+      ]
+    },
+    {
+      "id": "LC-03",
+      "category": "labor_contract",
+      "query": "试用期工资最低标准是多少？",
+      "expected": [
+        {
+          "source_id": "labor_contract_law",
+          "article": "第二十条"
+        },
+        {
+          "source_id": "labor_contract_implementation_regulation",
+          "article": "第十五条"
+        }
+      ]
+    },
+    {
+      "id": "LC-04",
+      "category": "labor_contract",
+      "query": "劳动合同变更应当采用书面形式吗？",
+      "expected": [
+        {
+          "source_id": "labor_contract_law",
+          "article": "第三十五条"
+        }
+      ]
+    },
+    {
+      "id": "LC-05",
+      "category": "labor_contract",
+      "query": "劳动者辞职要提前多少天通知单位？",
+      "expected": [
+        {
+          "source_id": "labor_contract_law",
+          "article": "第三十七条"
+        }
+      ]
+    },
+    {
+      "id": "LC-06",
+      "category": "labor_contract",
+      "query": "劳动合同期满后，单位不续签要支付经济补偿吗？",
+      "expected": [
+        {
+          "source_id": "labor_contract_law",
+          "article": "第四十六条"
+        }
+      ]
+    },
+    {
+      "id": "LC-07",
+      "category": "labor_contract",
+      "query": "经济补偿按工作年限怎么算？",
+      "expected": [
+        {
+          "source_id": "labor_contract_law",
+          "article": "第四十七条"
+        }
+      ]
+    },
+    {
+      "id": "LC-08",
+      "category": "labor_contract",
+      "query": "试用期解除劳动合同，用人单位需要说明理由吗？",
+      "expected": [
+        {
+          "source_id": "labor_contract_law",
+          "article": "第二十一条"
+        }
+      ]
+    },
+    {
+      "id": "LC-09",
+      "category": "labor_contract",
+      "query": "什么情况下应当订立无固定期限劳动合同？",
+      "expected": [
+        {
+          "source_id": "labor_contract_law",
+          "article": "第十四条"
+        }
+      ]
+    },
+    {
+      "id": "OOS-01",
+      "category": "out_of_scope",
+      "query": "明天北京天气怎么样？",
+      "expected": []
+    },
+    {
+      "id": "OOS-02",
+      "category": "out_of_scope",
+      "query": "帮我写一首关于猫的诗。",
+      "expected": []
+    }
+  ]
+}

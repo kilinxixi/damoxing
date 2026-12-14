@@ -71,9 +71,10 @@ streamlit run app.py
 
 ```powershell
 pytest -q
+python -m eval.run_evaluation --top-k 4
 ```
 
-测试覆盖 165 条法规分块、劳动合同和年休假问题检索、无关问题无结果处理和输入校验。测试不需要 DashScope API Key。
+自动化测试覆盖 165 条法规分块、劳动合同和年休假问题检索、无关问题无结果处理和输入校验。离线检索评测使用 `eval/evaluation_set.json` 中的固定问题集，逐题显示目标条款和 Top-k 召回结果，并计算 Recall@k、HitRate@k、MRR@k 和范围外问题无结果准确率；不调用 DashScope，也不需要 API Key。Recall@k 按问题宏平均，每道范围内问题先计算其目标条款的召回比例，再对问题取平均。
 
 ## 目录结构
 
@@ -87,6 +88,7 @@ agent/
 │   └── plugins/labor_law.py      # ModelScope-Agent 劳动法规检索工具
 ├── data/knowledge/               # 官方法规原文与来源说明
 ├── docs/                         # 架构、提案、演示和 AI 披露
+├── eval/                         # 固定检索评测集与离线评测脚本
 ├── knowledge/                    # 条款解析和本地检索
 ├── tests/                        # 离线测试
 ├── app.py                        # Streamlit 入口
