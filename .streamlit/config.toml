@@ -1,0 +1,22 @@
+[server]
+showEmailPrompt = false
+
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"
+backgroundColor = "#F8FBFF"
+secondaryBackgroundColor = "#EEF5FF"
+textColor = "#172B4D"
+linkColor = "#1D4ED8"
+borderColor = "#D6E4F0"
+font = "sans-serif"
+baseRadius = "medium"
+
+[theme.sidebar]
+backgroundColor = "#EFF6FF"
+secondaryBackgroundColor = "#E4EEFC"
+textColor = "#172B4D"
+codeTextColor = "#172B4D"
+borderColor = "#CBD9EA"
+primaryColor = "#1D4ED8"
+linkColor = "#1D4ED8"

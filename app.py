@@ -13,13 +13,13 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 load_dotenv(PROJECT_ROOT / ".env", override=True)
 
 st.set_page_config(
-    page_title="全国劳动法规问答助手",
+    page_title="劳动法专业知识库问答助手",
     page_icon="📚",
     layout="centered",
     initial_sidebar_state="expanded",
 )
 
-st.title("📚 全国劳动法规问答助手")
+st.title("劳动法专业知识库问答助手", icon=":material/menu_book:")
 st.caption("面向普通职工｜查询全国劳动法规｜回答附法规条款与官方来源")
 with st.container(border=True):
     st.subheader("助手介绍")

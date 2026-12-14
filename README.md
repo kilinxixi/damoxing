@@ -79,6 +79,8 @@ pytest -q
 
 ```text
 agent/
+├── .streamlit/
+│   └── config.toml              # Streamlit 蓝白主题与页面配置
 ├── agents/
 │   ├── agent.yaml                 # MS-Agent 与 DashScope 配置
 │   ├── ms_agent_adapter.py       # SDK 调用适配
