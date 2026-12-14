@@ -1,0 +1,5 @@
+ms-agent==1.7.0
+openai>=2.54,<3
+streamlit>=1.40,<2
+python-dotenv>=1.0,<2
+pytest>=8.0,<9
